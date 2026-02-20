@@ -1,0 +1,122 @@
+{
+  "heading": "G6_Word Problems on Subtraction",
+  "topics": [
+    {
+        "heading": "Word Problems on Subtraction",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["A zoo had 1,480 visitors on Saturday. On Sunday, only 1,125 visitors came.<br>How many fewer visitors came on Sunday?"],
+    "options": [
+      { "text": "355" },
+      { "text": "365" },
+      { "text": "375" },
+      { "text": "345" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": ["A farmer harvested 920 apples. He sold 475 apples at the market.<br>How many apples are left?"],
+    "options": [
+      { "text": "465" },
+      { "text": "455" },
+      { "text": "445" },
+      { "text": "435" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": ["A library had 1,200 books. It donated 368 books to a school.<br>How many books remain?"],
+    "options": [
+      { "text": "842" },
+      { "text": "832" },
+      { "text": "822" },
+      { "text": "852" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["Emma saved 650 rupees. She spent 275 rupees on a gift.<br>How much money does she have left?"],
+    "options": [
+      { "text": "375" },
+      { "text": "385" },
+      { "text": "395" },
+      { "text": "365" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": ["A school ordered 2,300 notebooks. They distributed 1,485 notebooks to students.<br>How many notebooks are still in storage?"],
+    "options": [
+      { "text": "805" },
+      { "text": "815" },
+      { "text": "825" },
+      { "text": "835" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": ["Noah had 780 stickers. He gave 246 stickers to his friends.<br>How many stickers does he have now?"],
+    "options": [
+      { "text": "544" },
+      { "text": "534" },
+      { "text": "524" },
+      { "text": "554" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": ["A cinema sold 1,750 tickets in one week. Out of these, 1,320 tickets were sold online.<br>How many tickets were sold at the counter?"],
+    "options": [
+      { "text": "410" },
+      { "text": "420" },
+      { "text": "430" },
+      { "text": "440" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": ["Mia had 540 marbles. She lost 189 marbles while playing.<br>How many marbles does she still have?"],
+    "options": [
+      { "text": "361" },
+      { "text": "351" },
+      { "text": "371" },
+      { "text": "341" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": ["A company produced 3,200 pens. It shipped 2,475 pens to stores.<br>How many pens are still in the factory?"],
+    "options": [
+      { "text": "725" },
+      { "text": "735" },
+      { "text": "745" },
+      { "text": "715" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": ["Lucas read 450 pages of a book that has 980 pages in total.<br>How many pages are left to read?"],
+    "options": [
+      { "text": "520" },
+      { "text": "530" },
+      { "text": "540" },
+      { "text": "510" }
+    ],
+    "answer": 1
+  }
+]
+
+
+      }
+  ]
+}
